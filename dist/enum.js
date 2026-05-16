@@ -6,15 +6,5 @@ var Colors;
     Colors[Colors["Green"] = 2] = "Green";
 })(Colors || (Colors = {}));
 let MyColor = Colors.Green;
-console.log(MyColor);
-// enum Status {
-//     Pending,
-//     Success,
-//     Declined,
-// }
-// let firstOrder: Status = Status.Pending;
-// setTimeout(() => {
-//     firstOrder = Status.Success;
-// }, 1000);
-// console.log(firstOrder);
+console.log(MyColor); // It returns the index number not the string 
 //# sourceMappingURL=enum.js.map
